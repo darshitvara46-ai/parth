@@ -1,0 +1,7 @@
+ 
+            body { font-family: Arial, sans-serif; background: black; color: white; text-align: center;}
+            button { padding: 8px 16px; margin: 10px; font-size: 14px; border-radius: 6px; border: 1px solid #ccc; cursor: pointer; background: #f0f0f0; color: #000;}
+            #bars { display: flex; align-items: flex-end; justify-content: center; height: 250px; gap: 8px; margin: 20px auto;}
+            .barWrap { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100px;}
+            .bar { background: #4da3ff; width: 24px; transition: height 0.15s linear;}
+            .value { margin-bottom: 4px; font: size 14px; font-weight: bold;}
